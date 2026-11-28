@@ -6,9 +6,8 @@ This project assesses the health of the Nigerian banking sector across capital, 
 
 The dashboard brings the main signals into one view: policy-rate changes, liquidity and lending ratios, credit to the private sector, latest soundness indicators and a risk read.
 
-[Open the dashboard](dashboard/index.html)
+[Open the live dashboard](https://blueeloop.github.io/Nigerian-Banking-Sector-Health-Check/)
 
-![Policy rates after 2023](reports/figures/policy_rates_2023_2025.png)
 
 ## Research question
 
@@ -61,6 +60,21 @@ The annual panel covers 2013–2025. The quarterly policy panel covers 2023Q1–
 ## Risk read
 
 Capital and liquidity buffers remain above regulatory minima, but asset quality is the main pressure point. NPLs are close to double the prudential benchmark even as CAR and liquidity remain above their thresholds.
+
+The patterns are descriptive: the data show what moved together, not proof that policy caused the changes.
+
+## Why the thresholds matter
+
+- **10% CAR:** the regulatory capital buffer. Higher ratios give banks more loss-absorbing capacity.
+- **30% liquidity ratio:** the short-term liquidity buffer. Higher ratios imply more liquid assets relative to liabilities.
+- **5% NPL benchmark:** the asset-quality threshold. Ratios above it signal higher credit risk and potential pressure on capital.
+
+## What to watch
+
+- Whether the NPL ratio moves back toward 5% or stays near double digits.
+- Whether CAR holds above 10% if asset quality weakens.
+- Whether liquidity stays comfortable while the CRR remains high.
+- Whether credit growth continues without a matching rise in NPLs.
 
 ## Visual highlights
 
