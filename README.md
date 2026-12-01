@@ -177,3 +177,13 @@ py -3 src/build_dashboard.py
 - [CBN Money and Credit Statistics](https://www.cbn.gov.ng/rates/mnycredit.html)
 
 Source definitions and handling rules are documented in the [data notes](notes/data_notes.md).
+
+## Processed data dictionary
+
+All processed files are in `data/processed/`.
+
+- `banking_panel_annual.csv` (13 rows, 2013-2025): `year`, year-end `date`, `mpr_pct`, `crr_prescribed_pct`, `crr_public_sector_pct`, `liquidity_ratio_pct`, `loan_to_deposit_ratio_pct` and `credit_to_private_sector_ngbn`.
+- `banking_panel_quarterly.csv` (12 rows): the same indicators keyed by `period` (`2023Q1` to `2025Q4`) and quarter-end `date`.
+- `liquidity_ratio_min_pct` (30) and `loan_to_deposit_ratio_max_pct` (80) are regulatory reference columns, not observed bank ratios.
+- `fsi_latest.csv` (3 rows): Q2 2026 snapshots for `liquidity_ratio`, `capital_adequacy_ratio` and `npl_ratio`, with `value_pct`, `previous_value_pct` and `benchmark_pct`.
+- `policy_change_summary.csv` (5 rows): precomputed changes with `metric`, `start`, `end`, `start_value`, `end_value`, `change` and `unit`. Rate changes are in percentage points; the credit-growth row is in per cent. `credit_to_private_sector_ngbn` is in naira billions.
